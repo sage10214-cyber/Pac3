@@ -1,0 +1,694 @@
+[1] = {
+	["self"] = {
+		["ClassName"] = "group",
+		["Name"] = "Aura farming",
+		["UniqueID"] = "7300153",
+	},
+	["children"] = {
+		[1] = {
+			["self"] = {
+				["ClassName"] = "group",
+				["Name"] = "aura",
+				["UniqueID"] = "7300152",
+			},
+			["children"] = {
+				[1] = {
+					["self"] = {
+						["ClassName"] = "event",
+						["Name"] = "toggle: aura",
+						["UniqueID"] = "7300151",
+						["Event"] = "command",
+						["Operator"] = "equal",
+						["Arguments"] = "aura@@0@@0",
+						["Invert"] = true,
+					},
+					["children"] = {
+					},
+				},
+				[2] = {
+					["self"] = {
+						["ClassName"] = "animation",
+						["Name"] = "arms crossed pose",
+						["UniqueID"] = "7300141",
+						["SequenceName"] = "pose_standing_02",
+					},
+					["children"] = {
+						[1] = {
+							["self"] = {
+								["ClassName"] = "event",
+								["Name"] = "stop pose when walking",
+								["UniqueID"] = "7300140",
+								["Event"] = "owner_velocity_length",
+								["Operator"] = "above",
+								["Arguments"] = "15",
+								["Invert"] = false,
+							},
+							["children"] = {
+							},
+						},
+					},
+				},
+				[3] = {
+					["self"] = {
+						["ClassName"] = "model2",
+						["Name"] = "cape (move me)",
+						["UniqueID"] = "7300139",
+						["Model"] = "models/pac/default.mdl",
+						["Alpha"] = 0,
+						["Bone"] = "spine 4",
+						["Position"] = Vector(2.1, -2.9, 0),
+						["Angles"] = Angle(0, 180, -90),
+					},
+					["children"] = {
+						[1] = {
+							["self"] = {
+								["ClassName"] = "model2",
+								["Name"] = "cape joint 1",
+								["UniqueID"] = "7300137",
+								["Model"] = "models/pac/default.mdl",
+								["Alpha"] = 0,
+								["Position"] = Vector(0, 0, 0),
+								["Angles"] = Angle(-84, 0, 0),
+							},
+							["children"] = {
+								[1] = {
+									["self"] = {
+										["ClassName"] = "proxy",
+										["Name"] = "wind 1",
+										["UniqueID"] = "7300101",
+										["VariableName"] = "Angles",
+										["Axis"] = "p",
+										["Expression"] = "-84+2*sin(time()*8-0)",
+									},
+									["children"] = {
+									},
+								},
+								[2] = {
+									["self"] = {
+										["ClassName"] = "proxy",
+										["Name"] = "sway",
+										["UniqueID"] = "7300102",
+										["VariableName"] = "Angles",
+										["Axis"] = "y",
+										["Expression"] = "5*sin(time()*2)",
+									},
+									["children"] = {
+									},
+								},
+								[3] = {
+									["self"] = {
+										["ClassName"] = "model2",
+										["Name"] = "cloth 1",
+										["UniqueID"] = "7300103",
+										["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_cape_side.obj",
+										["Scale"] = Vector(1, 1, 1),
+										["Material"] = "models/debug/debugwhite",
+										["Color"] = Vector(0.9, 0.9, 0.87),
+										["NoCulling"] = true,
+									},
+									["children"] = {
+									},
+								},
+								[4] = {
+									["self"] = {
+										["ClassName"] = "model2",
+										["Name"] = "cape joint 2",
+										["UniqueID"] = "7300136",
+										["Model"] = "models/pac/default.mdl",
+										["Alpha"] = 0,
+										["Position"] = Vector(6, -2.04, 0),
+										["Angles"] = Angle(8, 0, 0),
+									},
+									["children"] = {
+										[1] = {
+											["self"] = {
+												["ClassName"] = "proxy",
+												["Name"] = "wind 2",
+												["UniqueID"] = "7300104",
+												["VariableName"] = "Angles",
+												["Axis"] = "p",
+												["Expression"] = "(-76+4*sin(time()*8-0.85))-(-84+2*sin(time()*8-0))",
+											},
+											["children"] = {
+											},
+										},
+										[2] = {
+											["self"] = {
+												["ClassName"] = "model2",
+												["Name"] = "cloth 2",
+												["UniqueID"] = "7300105",
+												["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_cape_side.obj",
+												["Scale"] = Vector(1, 1.07, 1.07),
+												["Material"] = "models/debug/debugwhite",
+												["Color"] = Vector(0.9, 0.9, 0.87),
+												["NoCulling"] = true,
+											},
+											["children"] = {
+											},
+										},
+										[3] = {
+											["self"] = {
+												["ClassName"] = "model2",
+												["Name"] = "cape joint 3",
+												["UniqueID"] = "7300135",
+												["Model"] = "models/pac/default.mdl",
+												["Alpha"] = 0,
+												["Position"] = Vector(6, -2.1828, 0),
+												["Angles"] = Angle(26, 0, 0),
+											},
+											["children"] = {
+												[1] = {
+													["self"] = {
+														["ClassName"] = "proxy",
+														["Name"] = "wind 3",
+														["UniqueID"] = "7300106",
+														["VariableName"] = "Angles",
+														["Axis"] = "p",
+														["Expression"] = "(-50+6*sin(time()*8-1.7))-(-76+4*sin(time()*8-0.85))",
+													},
+													["children"] = {
+													},
+												},
+												[2] = {
+													["self"] = {
+														["ClassName"] = "model2",
+														["Name"] = "cloth 3",
+														["UniqueID"] = "7300107",
+														["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_cape_side.obj",
+														["Scale"] = Vector(1, 1.1449, 1.1449),
+														["Material"] = "models/debug/debugwhite",
+														["Color"] = Vector(0.9, 0.9, 0.87),
+														["NoCulling"] = true,
+													},
+													["children"] = {
+													},
+												},
+												[3] = {
+													["self"] = {
+														["ClassName"] = "model2",
+														["Name"] = "cape joint 4",
+														["UniqueID"] = "7300134",
+														["Model"] = "models/pac/default.mdl",
+														["Alpha"] = 0,
+														["Position"] = Vector(6, -2.3356, 0),
+														["Angles"] = Angle(22, 0, 0),
+													},
+													["children"] = {
+														[1] = {
+															["self"] = {
+																["ClassName"] = "proxy",
+																["Name"] = "wind 4",
+																["UniqueID"] = "7300108",
+																["VariableName"] = "Angles",
+																["Axis"] = "p",
+																["Expression"] = "(-28+6*sin(time()*8-2.55))-(-50+6*sin(time()*8-1.7))",
+															},
+															["children"] = {
+															},
+														},
+														[2] = {
+															["self"] = {
+																["ClassName"] = "model2",
+																["Name"] = "cloth 4",
+																["UniqueID"] = "7300109",
+																["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_cape_side.obj",
+																["Scale"] = Vector(1, 1.22504, 1.22504),
+																["Material"] = "models/debug/debugwhite",
+																["Color"] = Vector(0.9, 0.9, 0.87),
+																["NoCulling"] = true,
+															},
+															["children"] = {
+															},
+														},
+														[3] = {
+															["self"] = {
+																["ClassName"] = "model2",
+																["Name"] = "cape joint 5",
+																["UniqueID"] = "7300133",
+																["Model"] = "models/pac/default.mdl",
+																["Alpha"] = 0,
+																["Position"] = Vector(6, -2.49909, 0),
+																["Angles"] = Angle(10, 0, 0),
+															},
+															["children"] = {
+																[1] = {
+																	["self"] = {
+																		["ClassName"] = "proxy",
+																		["Name"] = "wind 5",
+																		["UniqueID"] = "7300110",
+																		["VariableName"] = "Angles",
+																		["Axis"] = "p",
+																		["Expression"] = "(-18+7*sin(time()*8-3.4))-(-28+6*sin(time()*8-2.55))",
+																	},
+																	["children"] = {
+																	},
+																},
+																[2] = {
+																	["self"] = {
+																		["ClassName"] = "model2",
+																		["Name"] = "cloth 5",
+																		["UniqueID"] = "7300111",
+																		["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_cape_side.obj",
+																		["Scale"] = Vector(1, 1.3108, 1.3108),
+																		["Material"] = "models/debug/debugwhite",
+																		["Color"] = Vector(0.9, 0.9, 0.87),
+																		["NoCulling"] = true,
+																	},
+																	["children"] = {
+																	},
+																},
+																[3] = {
+																	["self"] = {
+																		["ClassName"] = "model2",
+																		["Name"] = "cape joint 6",
+																		["UniqueID"] = "7300132",
+																		["Model"] = "models/pac/default.mdl",
+																		["Alpha"] = 0,
+																		["Position"] = Vector(6, -2.67402, 0),
+																		["Angles"] = Angle(4, 0, 0),
+																	},
+																	["children"] = {
+																		[1] = {
+																			["self"] = {
+																				["ClassName"] = "proxy",
+																				["Name"] = "wind 6",
+																				["UniqueID"] = "7300112",
+																				["VariableName"] = "Angles",
+																				["Axis"] = "p",
+																				["Expression"] = "(-14+8*sin(time()*8-4.25))-(-18+7*sin(time()*8-3.4))",
+																			},
+																			["children"] = {
+																			},
+																		},
+																		[2] = {
+																			["self"] = {
+																				["ClassName"] = "model2",
+																				["Name"] = "cloth 6",
+																				["UniqueID"] = "7300113",
+																				["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_cape_side.obj",
+																				["Scale"] = Vector(1, 1.40255, 1.40255),
+																				["Material"] = "models/debug/debugwhite",
+																				["Color"] = Vector(0.9, 0.9, 0.87),
+																				["NoCulling"] = true,
+																			},
+																			["children"] = {
+																			},
+																		},
+																		[3] = {
+																			["self"] = {
+																				["ClassName"] = "model2",
+																				["Name"] = "cape joint 7",
+																				["UniqueID"] = "7300131",
+																				["Model"] = "models/pac/default.mdl",
+																				["Alpha"] = 0,
+																				["Position"] = Vector(6, -2.86121, 0),
+																				["Angles"] = Angle(0, 0, 0),
+																			},
+																			["children"] = {
+																				[1] = {
+																					["self"] = {
+																						["ClassName"] = "proxy",
+																						["Name"] = "wind 7",
+																						["UniqueID"] = "7300114",
+																						["VariableName"] = "Angles",
+																						["Axis"] = "p",
+																						["Expression"] = "(-14+10*sin(time()*8-5.1))-(-14+8*sin(time()*8-4.25))",
+																					},
+																					["children"] = {
+																					},
+																				},
+																				[2] = {
+																					["self"] = {
+																						["ClassName"] = "model2",
+																						["Name"] = "cloth 7",
+																						["UniqueID"] = "7300115",
+																						["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_cape_side.obj",
+																						["Scale"] = Vector(1, 1.50073, 1.50073),
+																						["Material"] = "models/debug/debugwhite",
+																						["Color"] = Vector(0.9, 0.9, 0.87),
+																						["NoCulling"] = true,
+																					},
+																					["children"] = {
+																					},
+																				},
+																				[3] = {
+																					["self"] = {
+																						["ClassName"] = "model2",
+																						["Name"] = "cape joint 8",
+																						["UniqueID"] = "7300130",
+																						["Model"] = "models/pac/default.mdl",
+																						["Alpha"] = 0,
+																						["Position"] = Vector(6, -3.06149, 0),
+																						["Angles"] = Angle(-1, 0, 0),
+																					},
+																					["children"] = {
+																						[1] = {
+																							["self"] = {
+																								["ClassName"] = "proxy",
+																								["Name"] = "wind 8",
+																								["UniqueID"] = "7300116",
+																								["VariableName"] = "Angles",
+																								["Axis"] = "p",
+																								["Expression"] = "(-15+12*sin(time()*8-5.95))-(-14+10*sin(time()*8-5.1))",
+																							},
+																							["children"] = {
+																							},
+																						},
+																						[2] = {
+																							["self"] = {
+																								["ClassName"] = "model2",
+																								["Name"] = "cloth 8",
+																								["UniqueID"] = "7300117",
+																								["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_cape_side.obj",
+																								["Scale"] = Vector(1, 1.60578, 1.60578),
+																								["Material"] = "models/debug/debugwhite",
+																								["Color"] = Vector(0.9, 0.9, 0.87),
+																								["NoCulling"] = true,
+																							},
+																							["children"] = {
+																							},
+																						},
+																						[3] = {
+																							["self"] = {
+																								["ClassName"] = "model2",
+																								["Name"] = "cape joint 9",
+																								["UniqueID"] = "7300129",
+																								["Model"] = "models/pac/default.mdl",
+																								["Alpha"] = 0,
+																								["Position"] = Vector(6, -3.27579, 0),
+																								["Angles"] = Angle(-2, 0, 0),
+																							},
+																							["children"] = {
+																								[1] = {
+																									["self"] = {
+																										["ClassName"] = "proxy",
+																										["Name"] = "wind 9",
+																										["UniqueID"] = "7300118",
+																										["VariableName"] = "Angles",
+																										["Axis"] = "p",
+																										["Expression"] = "(-17+14*sin(time()*8-6.8))-(-15+12*sin(time()*8-5.95))",
+																									},
+																									["children"] = {
+																									},
+																								},
+																								[2] = {
+																									["self"] = {
+																										["ClassName"] = "model2",
+																										["Name"] = "cloth 9",
+																										["UniqueID"] = "7300119",
+																										["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_cape_side.obj",
+																										["Scale"] = Vector(1, 1.71819, 1.71819),
+																										["Material"] = "models/debug/debugwhite",
+																										["Color"] = Vector(0.9, 0.9, 0.87),
+																										["NoCulling"] = true,
+																									},
+																									["children"] = {
+																									},
+																								},
+																								[3] = {
+																									["self"] = {
+																										["ClassName"] = "model2",
+																										["Name"] = "cape joint 10",
+																										["UniqueID"] = "7300128",
+																										["Model"] = "models/pac/default.mdl",
+																										["Alpha"] = 0,
+																										["Position"] = Vector(6, -3.5051, 0),
+																										["Angles"] = Angle(-2, 0, 0),
+																									},
+																									["children"] = {
+																										[1] = {
+																											["self"] = {
+																												["ClassName"] = "proxy",
+																												["Name"] = "wind 10",
+																												["UniqueID"] = "7300120",
+																												["VariableName"] = "Angles",
+																												["Axis"] = "p",
+																												["Expression"] = "(-19+16*sin(time()*8-7.65))-(-17+14*sin(time()*8-6.8))",
+																											},
+																											["children"] = {
+																											},
+																										},
+																										[2] = {
+																											["self"] = {
+																												["ClassName"] = "model2",
+																												["Name"] = "cloth 10",
+																												["UniqueID"] = "7300121",
+																												["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_cape_side.obj",
+																												["Scale"] = Vector(1, 1.83846, 1.83846),
+																												["Material"] = "models/debug/debugwhite",
+																												["Color"] = Vector(0.9, 0.9, 0.87),
+																												["NoCulling"] = true,
+																											},
+																											["children"] = {
+																											},
+																										},
+																										[3] = {
+																											["self"] = {
+																												["ClassName"] = "model2",
+																												["Name"] = "cape joint 11",
+																												["UniqueID"] = "7300127",
+																												["Model"] = "models/pac/default.mdl",
+																												["Alpha"] = 0,
+																												["Position"] = Vector(6, -3.75046, 0),
+																												["Angles"] = Angle(-3, 0, 0),
+																											},
+																											["children"] = {
+																												[1] = {
+																													["self"] = {
+																														["ClassName"] = "proxy",
+																														["Name"] = "wind 11",
+																														["UniqueID"] = "7300122",
+																														["VariableName"] = "Angles",
+																														["Axis"] = "p",
+																														["Expression"] = "(-22+18*sin(time()*8-8.5))-(-19+16*sin(time()*8-7.65))",
+																													},
+																													["children"] = {
+																													},
+																												},
+																												[2] = {
+																													["self"] = {
+																														["ClassName"] = "model2",
+																														["Name"] = "cloth 11",
+																														["UniqueID"] = "7300123",
+																														["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_cape_side.obj",
+																														["Scale"] = Vector(1, 1.96715, 1.96715),
+																														["Material"] = "models/debug/debugwhite",
+																														["Color"] = Vector(0.9, 0.9, 0.87),
+																														["NoCulling"] = true,
+																													},
+																													["children"] = {
+																													},
+																												},
+																												[3] = {
+																													["self"] = {
+																														["ClassName"] = "model2",
+																														["Name"] = "cape joint 12",
+																														["UniqueID"] = "7300126",
+																														["Model"] = "models/pac/default.mdl",
+																														["Alpha"] = 0,
+																														["Position"] = Vector(6, -4.01299, 0),
+																														["Angles"] = Angle(-3, 0, 0),
+																													},
+																													["children"] = {
+																														[1] = {
+																															["self"] = {
+																																["ClassName"] = "proxy",
+																																["Name"] = "wind 12",
+																																["UniqueID"] = "7300124",
+																																["VariableName"] = "Angles",
+																																["Axis"] = "p",
+																																["Expression"] = "(-25+20*sin(time()*8-9.35))-(-22+18*sin(time()*8-8.5))",
+																															},
+																															["children"] = {
+																															},
+																														},
+																														[2] = {
+																															["self"] = {
+																																["ClassName"] = "model2",
+																																["Name"] = "cloth 12",
+																																["UniqueID"] = "7300125",
+																																["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_cape_side.obj",
+																																["Scale"] = Vector(1, 2.10485, 2.10485),
+																																["Material"] = "models/debug/debugwhite",
+																																["Color"] = Vector(0.9, 0.9, 0.87),
+																																["NoCulling"] = true,
+																															},
+																															["children"] = {
+																															},
+																														},
+																													},
+																												},
+																											},
+																										},
+																									},
+																								},
+																							},
+																						},
+																					},
+																				},
+																			},
+																		},
+																	},
+																},
+															},
+														},
+													},
+												},
+											},
+										},
+									},
+								},
+							},
+						},
+						[2] = {
+							["self"] = {
+								["ClassName"] = "model2",
+								["Name"] = "shoulder mantle",
+								["UniqueID"] = "7300138",
+								["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_mantle.obj",
+								["Material"] = "models/debug/debugwhite",
+								["Color"] = Vector(0.9, 0.9, 0.87),
+								["NoCulling"] = true,
+							},
+							["children"] = {
+							},
+						},
+					},
+				},
+				[4] = {
+					["self"] = {
+						["ClassName"] = "sound",
+						["Name"] = "wind sound",
+						["UniqueID"] = "7300142",
+						["Sound"] = "ambient/wind/wind_snippet1.wav",
+						["Volume"] = 0.35,
+						["Pitch"] = 0.4,
+						["SoundLevel"] = 70,
+						["Loop"] = true,
+					},
+					["children"] = {
+					},
+				},
+			},
+		},
+		[2] = {
+			["self"] = {
+				["ClassName"] = "group",
+				["Name"] = "sunlight",
+				["UniqueID"] = "7300147",
+			},
+			["children"] = {
+				[1] = {
+					["self"] = {
+						["ClassName"] = "event",
+						["Name"] = "toggle: aurasun",
+						["UniqueID"] = "7300143",
+						["Event"] = "command",
+						["Operator"] = "equal",
+						["Arguments"] = "aurasun@@0@@0",
+						["Invert"] = true,
+					},
+					["children"] = {
+					},
+				},
+				[2] = {
+					["self"] = {
+						["ClassName"] = "model2",
+						["Name"] = "light shaft",
+						["UniqueID"] = "7300144",
+						["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_sunlight.obj",
+						["Bone"] = "pos_noang",
+						["Material"] = "models/debug/debugwhite",
+						["Color"] = Vector(1, 0.95, 0.75),
+						["Alpha"] = 0.07,
+						["NoLighting"] = true,
+						["NoCulling"] = true,
+						["Translucent"] = true,
+					},
+					["children"] = {
+					},
+				},
+				[3] = {
+					["self"] = {
+						["ClassName"] = "light2",
+						["Name"] = "sun glow",
+						["UniqueID"] = "7300145",
+						["Bone"] = "pos_noang",
+						["Position"] = Vector(-20, 0, 90),
+						["Color"] = Vector(1, 0.9, 0.65),
+						["Brightness"] = 3,
+						["Size"] = 170,
+					},
+					["children"] = {
+					},
+				},
+				[4] = {
+					["self"] = {
+						["ClassName"] = "particles",
+						["Name"] = "floating dust",
+						["UniqueID"] = "7300146",
+						["Bone"] = "pos_noang",
+						["Position"] = Vector(0, 0, 45),
+						["Material"] = "sprites/light_glow02_add",
+						["Additive"] = true,
+						["Color1"] = Vector(255, 235, 180),
+						["Color2"] = Vector(255, 250, 230),
+						["RandomColor"] = true,
+						["PositionSpread"] = 30,
+						["StartSize"] = 1.2,
+						["EndSize"] = 0.4,
+						["StartAlpha"] = 120,
+						["EndAlpha"] = 0,
+						["DieTime"] = 2.5,
+						["FireDelay"] = 0.12,
+						["Velocity"] = 8,
+						["Spread"] = 1,
+						["AirResistance"] = 5,
+						["Gravity"] = Vector(6, 0, -3),
+						["Collide"] = false,
+						["Lighting"] = false,
+						["Follow"] = false,
+					},
+					["children"] = {
+					},
+				},
+			},
+		},
+		[3] = {
+			["self"] = {
+				["ClassName"] = "group",
+				["Name"] = "beam to stand on",
+				["UniqueID"] = "7300150",
+			},
+			["children"] = {
+				[1] = {
+					["self"] = {
+						["ClassName"] = "event",
+						["Name"] = "toggle: aurabeam",
+						["UniqueID"] = "7300148",
+						["Event"] = "command",
+						["Operator"] = "equal",
+						["Arguments"] = "aurabeam@@0@@0",
+						["Invert"] = true,
+					},
+					["children"] = {
+					},
+				},
+				[2] = {
+					["self"] = {
+						["ClassName"] = "model2",
+						["Name"] = "beam",
+						["UniqueID"] = "7300149",
+						["Model"] = "https://raw.githubusercontent.com/sage10214-cyber/Pac3/refs/heads/main/aura_beam.obj",
+						["Bone"] = "pos_noang",
+						["Material"] = "models/debug/debugwhite",
+						["Color"] = Vector(0.27, 0.2, 0.14),
+						["NoCulling"] = true,
+					},
+					["children"] = {
+					},
+				},
+			},
+		},
+	},
+},
